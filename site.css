@@ -24,7 +24,7 @@
   --on-fill-soft: #e4e6e7;
   --on-fill-mute: #b9c4c7;
   color-scheme: light;
-  --serif: "Newsreader", "Iowan Old Style", Georgia, serif;
+  --serif: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
   --sans: "Inter", system-ui, sans-serif;
   --mono: "DM Mono", ui-monospace, monospace;
   --r: 0;
@@ -371,7 +371,7 @@ footer.home-foot {
   font-family: var(--mono);
   border: 1px solid var(--line);
   padding: 0 5px;
-  border-radius: 3px;
+  border-radius: 0;
 }
 .jump input {
   width: 100%;
@@ -594,7 +594,7 @@ body.home-page {
 }
 .topbar kbd {
   font-family: var(--mono);
-  border-radius: 3px;
+  border-radius: 0;
   color: var(--muted);
 }
 .phead .mono {
@@ -1119,7 +1119,7 @@ body:not(.home-page) .phead .sub, body:not(.home-page) .phead .badge {
 }
 .doc > .tw > table, .doc > .panel > .tw > table {
   background: var(--surface);
-  border-radius: 8px;
+  border-radius: 0;
   box-shadow: 0 10px 30px color-mix(in srgb, var(--deep) 8%, transparent);
   overflow: hidden;
 }
@@ -3482,7 +3482,7 @@ body.p03 .step:not(.static) .sn {
   scroll-margin-top: 100px;
   border: 1px solid var(--line);
   background: var(--surface);
-  border-radius: 2px;
+  border-radius: 0;
   margin-bottom: 0.7rem;
   overflow: hidden;
 }
@@ -3624,13 +3624,13 @@ body.p03 .step:not(.static) .sn {
   width: 120px;
   height: 2px;
   background: var(--tint-2);
-  border-radius: 1px;
+  border-radius: 0;
   margin: 0 auto;
 }
 .p05 .overall > div {
   height: 100%;
   background: var(--tint-1);
-  border-radius: 1px;
+  border-radius: 0;
   transition: width 0.5s linear;
 }
 .p05 .card {
@@ -3816,7 +3816,7 @@ body.p03 .step:not(.static) .sn {
   border: 1px solid var(--tint-1);
   color: var(--muted);
   padding: 10px 28px;
-  border-radius: 40px;
+  border-radius: 0;
   font-size: 13px;
   letter-spacing: 0.08em;
 }
@@ -3846,7 +3846,7 @@ body.p03 .step:not(.static) .sn {
   background: none;
   border: 1px solid var(--tint-1);
   color: var(--head);
-  border-radius: 40px;
+  border-radius: 0;
   padding: 8px 18px;
   font-size: 12px;
   letter-spacing: 0.08em;
@@ -4029,14 +4029,14 @@ body.p03 .step:not(.static) .sn {
   width: 120px;
   height: 2px;
   background: var(--tint-2);
-  border-radius: 1px;
+  border-radius: 0;
   margin-bottom: 18px;
 }
 .p05 .x-prog > div {
   height: 100%;
   width: 0;
   background: var(--accent);
-  border-radius: 1px;
+  border-radius: 0;
 }
 .p05 .x-adjust {
   width: 100%;
@@ -4296,7 +4296,7 @@ body.p03 .step:not(.static) .sn {
 }
 .p06 #app .chip {
   padding: 4px 10px;
-  border-radius: 99px;
+  border-radius: 0;
   background: var(--tint-3);
   font-size: 0.78rem;
 }
@@ -4801,7 +4801,7 @@ body.p03 .step:not(.static) .sn {
 .p09 .doc > section.zz:nth-of-type(even) {
   grid-template-columns: minmax(0, 1.7fr) minmax(0, 0.8fr);
   background: color-mix(in srgb, var(--slate) 14%, var(--page));
-  border-radius: 14px;
+  border-radius: 0;
 }
 .p09 .doc > section.zz:nth-of-type(even) > * {
   grid-column: 1;
@@ -5583,7 +5583,7 @@ body.p09 .doc > section.zz:nth-of-type(even) {
   margin: 28px 0 40px;
   padding: clamp(20px, 4vw, 48px);
   border: 0;
-  border-radius: 14px;
+  border-radius: 0;
   overflow-x: auto;
   background: color-mix(in srgb, var(--slate) 16%, var(--page));
 }
