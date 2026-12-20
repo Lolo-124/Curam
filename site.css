@@ -4392,16 +4392,16 @@ body.p03 .step:not(.static) .sn {
   --sp: #edeae4;
   --si: #2b2824;
   --sr: rgba(43, 40, 36, 0.14);
-  --k-work: #707a86;
-  --k-class: #6e3d50;
-  --k-gym: #6b7a65;
-  --k-hw: #c4a87a;
-  --k-create: #c09498;
-  --k-faith: #9a7885;
-  --k-routine: #d4c8bf;
-  --k-night: #44494e;
-  --k-walk: #8a929c;
-  --k-eat: #8b6835;
+  --k-work: #7685a7;
+  --k-class: #85688a;
+  --k-gym: #809487;
+  --k-hw: #c5aba9;
+  --k-create: #b294a0;
+  --k-faith: #9d7d96;
+  --k-routine: #d7c4b2;
+  --k-night: #5c7797;
+  --k-walk: #688c90;
+  --k-eat: #90a7b5;
 }
 :root[data-theme="dark"] .p07 .sheet, :root[data-theme="dark"] .p07 .slip {
   --sp: #1b1a19;
