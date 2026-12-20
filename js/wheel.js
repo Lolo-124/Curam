@@ -59,7 +59,7 @@
     const c = cards[i];
     const t = c.querySelector(".t");
     capT.textContent = t ? t.childNodes[0].textContent.trim() : "";
-    capG.textContent = (c.getAttribute("data-group") || "").split("—")[0].trim();
+    if (capG) capG.textContent = (c.getAttribute("data-group") || "").split("—")[0].trim();
   }
   function layout() {
     const vw = window.innerWidth;

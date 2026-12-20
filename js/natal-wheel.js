@@ -9,13 +9,14 @@
 (() => {
   "use strict";
   const NS = "http://www.w3.org/2000/svg";
+  // Colours come from the front-page stamps (background, text on it).
   const PAL = [
-    ["var(--accent)", "#f2f2f2"],
-    ["color-mix(in srgb, var(--slate) 50%, #f2f2f2)", "#151515"],
-    ["var(--navy)", "#f2f2f2"],
-    ["var(--slate)", "#151515"],
-    ["#151515", "#f2f2f2"],
-    ["color-mix(in srgb, var(--accent) 38%, #f2f2f2)", "#151515"],
+    ["#85688a", "#ffffff"],
+    ["#b294a0", "#2b2824"],
+    ["#d7c4b2", "#2b2824"],
+    ["#90a7b5", "#2b2824"],
+    ["#5c7797", "#ffffff"],
+    ["#809487", "#ffffff"],
   ];
   const el = (tag, attrs = {}, parent) => {
     const e = document.createElementNS(NS, tag);
